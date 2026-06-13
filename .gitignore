@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+outputs_5cls_sanitation/
+merged_dataset/
+node_modules/
+.env
+.DS_Store
